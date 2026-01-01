@@ -1,0 +1,232 @@
+.experience-section {
+    width: 100vw;
+    margin: 70px 0 0 0;
+    padding: 80px 0;
+    box-sizing: border-box;
+    min-height: auto;
+    background-color: #FFDA74;
+    border-radius: 0;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+
+}
+
+.title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.experience_title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-normal);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-relaxed);
+    letter-spacing: 3px;
+    opacity: var(--opacity-medium);
+    text-transform: uppercase;
+    text-align: center;
+    width: 100%;
+    color: var(--text-color);
+}
+
+.experience-h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-2xl);
+    line-height: var(--line-height-normal);
+    margin-top: var(--spacing-xl);
+    text-align: center;
+    width: 100%;
+    color: var(--text-color);
+}
+
+.experience_title-p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-normal);
+    font-size: var(--font-size-md);
+    line-height: var(--line-height-relaxed);
+    margin-top: var(--spacing-md);
+    width: 100%;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    color: var(--text-color);
+}
+
+.skills_title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-normal);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-relaxed);
+    opacity: var(--opacity-medium);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--text-color);
+}
+
+.my_skills {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-2xl);
+    line-height: var(--line-height-normal);
+    margin-top: var(--spacing-xl);
+    color: var(--text-color);
+}
+
+.progress_title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-normal);
+    font-size: var(--font-size-md);
+    line-height: var(--line-height-relaxed);
+    margin-top: var(--spacing-md);
+    color: var(--text-color);
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.experience-card {
+    border: 1px solid rgba(0,0,0,0.1);
+    border-radius: 10px;
+    padding: 30px;
+    box-sizing: border-box;
+    width: 590px;
+    height: 338px;
+    background-color: var(--card-bg);
+}
+
+.experience-card h3 {
+    font-size: var(--font-size-lg);
+    color: var(--text-color);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: 10px;
+}
+
+.experience-card p {
+    font-size: var(--font-size-md);
+    color: var(--text-color);
+    line-height: var(--line-height-relaxed);
+    margin-bottom: 25px;
+    width: 430px;
+    opacity: 0.8;
+}
+
+.experience-card h2 {
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--text-color);
+    margin: 0;
+    margin-top: 80px;
+    opacity: 0.9;
+}
+
+.experience-card{
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 320px) {
+    .experience-section {
+        margin-top: 25px;
+        padding: 25px 0;
+        min-height: auto;
+        width: 100vw;
+        position: relative;
+        left: 0;
+        margin-left: calc(-50vw + 50%);
+        margin-right: calc(-50vw + 50%);
+    }
+
+    .experience_title {
+        font-size: 11px;
+        letter-spacing: 2px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .experience-h2 {
+        font-size: 24px;
+        text-align: center;
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    .experience_title-p {
+        font-size: 13px;
+        margin-left: 0;
+        padding: 0 15px;
+        text-align: center;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .experience-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 0 15px;
+        margin-top: 25px;
+    }
+
+    .experience-card {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        left: 0;
+        top: 0;
+    }
+
+    .experience-card h3 {
+        font-size: 16px;
+    }
+
+    .experience-card p {
+        font-size: 13px;
+        width: 100%;
+        margin-bottom: 12px;
+        line-height: 1.4;
+    }
+
+    .experience-card h2 {
+        font-size: 50px;
+        margin-top: 25px;
+    }
+}

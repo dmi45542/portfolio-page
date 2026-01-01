@@ -1,0 +1,229 @@
+.section_1 {
+    width: 100vw;
+    margin: 70px 0 0 0;
+    padding: 60px 0;
+    box-sizing: border-box;
+    min-height: 637px;
+    background-color: #FFDA74;
+    border-radius: 0; /* Убираем скругления для полного растягивания */
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.container {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+    width: 1200px;
+    margin: 0 auto; /* Авто-отступы по бокам */
+    padding: 0 20px; /* Фиксированные отступы */
+    box-sizing: border-box;
+}
+
+.skills_title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 140%;
+    opacity: 30%;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.my_skills {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 120%;
+    margin-top: 30px;
+}
+
+.progress_title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    margin-top: 14px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    width: 340px;
+    height: 225px;
+    margin-top: 50px;
+    margin-left: 220px;
+    border-radius: 2px;
+    gap: 10px;
+    list-style-type: none;
+}
+
+.skills span {
+  background-color: #000;
+  color: #fff;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 400
+}
+
+.skills-bars {
+  width: 300px;
+  margin-top: 55px;
+}
+
+.skills-bars h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.skill {
+  margin-bottom: 18px;
+}
+
+.skill p {
+  margin: 0 0 6px 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.progress {
+  background: #fff;
+  height: 6px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: #000;
+  height: 100%;
+  border-radius: 4px;
+}
+
+.skills li{
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.skills li:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Адаптация для 320px */
+/* Адаптация для 320px */
+@media (max-width: 320px) {
+    .section_1 {
+        width: 100vw;
+        margin: 40px 0 0 0;
+        padding: 40px 1rem;
+        min-height: auto;
+        position: relative;
+        left: 50%;
+        right: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+        box-sizing: border-box;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .skills_title {
+        font-size: 12px;
+        letter-spacing: 2px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .my_skills {
+        font-size: 24px;
+        margin-top: 20px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .progress_title {
+        font-size: 14px;
+        margin-top: 10px;
+        text-align: center;
+        width: 100%;
+        padding: 0 1rem;
+    }
+
+    .skills {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        height: auto;
+        margin-top: 30px;
+        margin-left: 0;
+        gap: 8px;
+        justify-content: center;
+        padding: 0 1rem;
+    }
+
+    .skills span {
+        background-color: #000;
+        color: #fff;
+        padding: 6px 12px;
+        font-size: 12px;
+        font-weight: 400;
+        border-radius: 4px;
+    }
+
+    .skills-bars {
+        width: 100%;
+        margin-top: 30px;
+        padding: 0 1rem;
+    }
+
+    .skills-bars h2 {
+        margin-bottom: 15px;
+        font-size: 18px;
+        font-weight: 700;
+        text-align: center;
+    }
+
+    .skill {
+        margin-bottom: 15px;
+    }
+
+    .skill p {
+        margin: 0 0 5px 0;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    .progress {
+        background: #fff;
+        height: 5px;
+        border-radius: 3px;
+    }
+
+    .progress-bar {
+        background: #000;
+        height: 100%;
+        border-radius: 3px;
+    }
+}
